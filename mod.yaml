@@ -1,0 +1,3 @@
+title: "Custom Storage Capacity (自定义存储容器容量)"
+description: "【Powered by AI / AI 开发制作】Customize Solid, Liquid, and Gas storage capacity multipliers independently (1x–20x, default 5x), plus an in-game Max Capacity slider for Liquid/Gas Reservoirs with MiniLiquidReservoir support. | 分别自定义固体、液体、气体三类存储容器的容量倍率（1~20 倍，默认均为 5 倍），并为液体与气体储库新增游戏内最大容量限制滑块，支持联动小型储液库。源码 / Source: https://github.com/zheng-fc/ONI-CustomStorageCapacity"
+staticID: "CustomStorageCapacity"

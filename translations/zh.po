@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CustomStorageCapacity 1.1.0\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"PO-Revision-Date: 2026-04-01 00:00+0000\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Application: Oxygen Not Included\n"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.CATEGORY_MULTIPLIERS
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.CATEGORY_MULTIPLIERS"
+msgid "Capacity Multipliers (1x-20x)"
+msgstr "容量倍率设置 (1~20倍)"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.CATEGORY_SCOPE
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.CATEGORY_SCOPE"
+msgid "Scope Filters"
+msgstr "作用范围细分"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.SOLID_MULTIPLIER.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.SOLID_MULTIPLIER.NAME"
+msgid "Solid Storage Capacity Multiplier"
+msgstr "固体存储容量倍率"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.SOLID_MULTIPLIER.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.SOLID_MULTIPLIER.TOOLTIP"
+msgid "Set the capacity multiplier for solid storage containers (1x-20x, default 5x).\nCovers Storage Bins, Smart Storage Bins, Storage Tiles, Automatic Dispensers, Wood Storage, plus enabled Food, Conveyor, and Rocket Solid Cargo Bays below."
+msgstr "设置固体存储容器的容量倍数（1~20 倍，默认 5 倍）。\n涵盖：存储箱、智能存储箱、存储砖、自动落物器、木材存储箱，以及下方勾选的食物、轨道运输与火箭固体货舱。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.LIQUID_MULTIPLIER.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.LIQUID_MULTIPLIER.NAME"
+msgid "Liquid Storage Capacity Multiplier"
+msgstr "液体存储容量倍率"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.LIQUID_MULTIPLIER.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.LIQUID_MULTIPLIER.TOOLTIP"
+msgid "Set the capacity multiplier for liquid storage containers (1x-20x, default 5x).\nCovers Liquid Reservoirs, Mini Liquid Reservoirs (MiniLiquidReservoir), plus enabled Liquid Bottlers and Rocket Liquid Cargo Bays below."
+msgstr "设置液体存储容器的容量倍数（1~20 倍，默认 5 倍）。\n涵盖：储液库、小型储液库（MiniLiquidReservoir），以及下方勾选的液体装瓶器与火箭液缸货舱。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.GAS_MULTIPLIER.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.GAS_MULTIPLIER.NAME"
+msgid "Gas Storage Capacity Multiplier"
+msgstr "气体存储容量倍率"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.GAS_MULTIPLIER.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.GAS_MULTIPLIER.TOOLTIP"
+msgid "Set the capacity multiplier for gas storage containers (1x-20x, default 5x).\nCovers Gas Reservoirs, plus enabled Gas Canister Fillers and Rocket Gas Cargo Bays below."
+msgstr "设置气体存储容器的容量倍数（1~20 倍，默认 5 倍）。\n涵盖：储气库，以及下方勾选的气体装罐器与火箭气罐货舱。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_FOOD_STORAGE.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_FOOD_STORAGE.NAME"
+msgid "Include Food Storage"
+msgstr "包含食物存储容器"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_FOOD_STORAGE.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_FOOD_STORAGE.TOOLTIP"
+msgid "When enabled, Ration Boxes, Refrigerators, and Mini Fridges also scale with the Solid Storage Capacity Multiplier."
+msgstr "开启后，口粮箱、冰箱、壁挂/迷你冰箱也会按「固体存储容量倍率」扩容。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_CONVEYOR_STORAGE.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_CONVEYOR_STORAGE.NAME"
+msgid "Include Conveyor Storage"
+msgstr "包含轨道运输容器"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_CONVEYOR_STORAGE.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_CONVEYOR_STORAGE.TOOLTIP"
+msgid "When enabled, Conveyor Loaders and Conveyor Receptacles also scale with the Solid Storage Capacity Multiplier."
+msgstr "开启后，运输装载器、运输存放器也会按「固体存储容量倍率」扩容。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_BOTTLERS.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_BOTTLERS.NAME"
+msgid "Include Bottlers & Canister Fillers"
+msgstr "包含装瓶与装罐器"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_BOTTLERS.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_BOTTLERS.TOOLTIP"
+msgid "When enabled, Liquid Bottlers and Gas Canister Fillers also scale with the Liquid and Gas multipliers respectively."
+msgstr "开启后，液体装瓶器与气体装罐器的最大容量也会分别按液体/气体倍率扩容。"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_ROCKET_CARGO_BAYS.NAME
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_ROCKET_CARGO_BAYS.NAME"
+msgid "Include Rocket Cargo Bays"
+msgstr "包含火箭货舱"
+
+#. CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_ROCKET_CARGO_BAYS.TOOLTIP
+msgctxt "CustomStorageCapacity.STRINGS.CUSTOMSTORAGECAPACITY.OPTIONS.INCLUDE_ROCKET_CARGO_BAYS.TOOLTIP"
+msgid "When enabled, Solid, Liquid, and Gas Rocket Cargo Bays also scale with their respective multipliers."
+msgstr "开启后，火箭的固体货舱、液缸货舱、气罐货舱也会分别按固体/液体/气体倍率扩容。"
